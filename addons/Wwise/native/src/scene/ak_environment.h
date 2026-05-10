@@ -27,6 +27,9 @@ public:
 	void _on_area_entered(const Area3D* area);
 	void _on_area_exited(const Area3D* area);
 
+	void _on_body_entered(const Node3D* body);
+	void _on_body_exited(const Node3D* body);
+
 	void set_aux_bus(const Ref<WwiseAuxBus>& aux_bus);
 	Ref<WwiseAuxBus> get_aux_bus() const;
 

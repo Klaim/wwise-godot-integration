@@ -402,7 +402,7 @@ if env["platform"] == "windows":
         CPPDEFINES=["WIN32", "_WIN32", "_WINDOWS", "_CRT_SECURE_NO_WARNINGS", "UNICODE"]
     )
 
-    env.Append(CCFLAGS=["/std:c++20", "/bigobj"])
+    env.Append(CCFLAGS=["/std:c++latest", "/bigobj"])
     env.Append(LINKFLAGS=["/INCREMENTAL:NO"])
     env['CXXFLAGS'] = [flag for flag in env['CXXFLAGS'] if flag != '/std:c++17']
 
